@@ -1,7 +1,5 @@
 ; Disassembly of Pac-Man.bin
-; 4 KB Atari 2600-style 6502 cartridge image
-; Assumed ROM mapping: $F000-$FFFF (reset vector points to $F000)
-; Linear sweep: embedded data may be displayed as instructions.
+; I'm not sure if it works entirely but most should work i think
 
 $F000:  D8        CLD
 $F001:  78        SEI
